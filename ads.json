@@ -1,0 +1,12 @@
+{
+  "interstitial": {
+    "imageUrl": "",
+    "text": "FOR LEASE SIZE BANNER = 300 x 120 pixel",
+    "clickUrl": "https://wa.me/6288290097553"
+  },
+  "banner": {
+    "imageUrl": "",
+    "text": "FOR LEASE SIZE BANNER = 340 x 40 pixel",
+    "clickUrl": "https://wa.me/6288290097553"
+  }
+}
